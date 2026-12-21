@@ -1,0 +1,12 @@
+source_folder,protocol,method,main_lr,aux_sgd_multiplier,main_weight_decay,seeds,val_mean_pct,val_sd_pct,test_mean_pct,test_sd_pct
+exp1-20261102,tuned,adamw,1.0,0.3,0.1,1000-1004,87.912,0.310677,87.722,0.442798
+exp1-20261102,tuned,muon,0.6,1.0,0.1,1000-1004,92.112,0.352874,91.778,0.193959
+exp1-20261102,tuned,normuon,0.6,1.0,0.1,1000-1004,92.1,0.231948,91.748,0.215221
+exp1-20261102,tuned,muon_rms,0.01,1.0,0.1,1000-1004,91.216,0.195653,90.586,0.099649
+exp1-20261102,tuned,post,0.01,1.0,0.0,1000-1004,91.18,0.219089,90.756,0.102372
+exp1-20261102,tuned,pre_momentum,0.01,0.3,0.01,1000-1004,90.984,0.37667,90.444,0.131263
+exp1-20261102,tuned,front_gradient,0.01,1.0,0.1,1000-1004,91.396,0.194628,90.714,0.070214
+official-conv-grid-20261112,tuned,normuon,0.6,1.0,0.1,2000-2004,91.888,0.418234,,
+official-conv-grid-20261112,tuned,normuon_2d_bf16,0.6,1.0,0.1,2000-2004,91.98,0.17088,,
+official-conv-grid-20261112,tuned,normuon_official4d_fp32,0.6,1.0,0.1,2000-2004,92.092,0.12775,,
+official-conv-grid-20261112,tuned,normuon_official4d_bf16,0.6,0.3,0.1,2000-2004,91.944,0.12522,,
